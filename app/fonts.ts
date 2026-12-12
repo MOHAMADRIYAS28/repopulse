@@ -1,4 +1,9 @@
-import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
+
+import {
+  Space_Grotesk,
+  Inter,
+  JetBrains_Mono,
+} from "next/font/google";
 
 export const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
